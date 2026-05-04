@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mutlu Yıllar</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="stars"></div>
+    <div class="stars"></div>
+    <div class="stars"></div>
+
+
+    <div id="container">
+        <h1 id="title">Dileğini Tut!</h1>
+
+        <div class="scene">
+            <div id="cake-wrapper">
+                <svg id="cake-svg" viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg">
+                    <defs>
+                        <filter id="shadow" x="-50%" y="-50%" width="200%" height="200%">
+                            <feDropShadow dx="0" dy="25" stdDeviation="20" flood-color="#000" flood-opacity="0.6" />
+                        </filter>
+                        <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+                            <feGaussianBlur stdDeviation="4" result="blur" />
+                            <feComposite in="SourceGraphic" in2="blur" operator="over" />
+                        </filter>
+                        <filter id="candleGlow" x="-50%" y="-50%" width="200%" height="200%">
+                            <feDropShadow dx="0" dy="0" stdDeviation="15" flood-color="#ffb400" flood-opacity="0.3" />
+                        </filter>
+
+                        <linearGradient id="cakeBody" x1="0" y1="0" x2="0" y2="1">
+                            <stop offset="0%" stop-color="#4A2F1D" />
+                            <stop offset="100%" stop-color="#211209" />
+                        </linearGradient>
+                        <linearGradient id="frosting" x1="0" y1="0" x2="0" y2="1">
+                            <stop offset="0%" stop-color="#FFFFFF" />
+                            <stop offset="100%" stop-color="#F2DFCE" />
+                        </linearGradient>
+                        <linearGradient id="plateLayer1" x1="0" y1="0" x2="0" y2="1">
+                            <stop offset="0%" stop-color="#FFDF73" />
+                            <stop offset="100%" stop-color="#B88A44" />
+                        </linearGradient>
+                        <linearGradient id="plateLayer2" x1="0" y1="0" x2="1" y2="0">
+                            <stop offset="0%" stop-color="#FFEBB3" />
+                            <stop offset="50%" stop-color="#D4AF37" />
+                            <stop offset="100%" stop-color="#AA7926" />
+                        </linearGradient>
+                        <linearGradient id="candleBase" x1="0" y1="0" x2="1" y2="0">
+                            <stop offset="0%" stop-color="#FFF5E6" />
+                            <stop offset="50%" stop-color="#FFFFFF" />
+                            <stop offset="100%" stop-color="#EBE0D0" />
+                        </linearGradient>
+                    </defs>
+
+                    <ellipse cx="200" cy="450" rx="140" ry="25" fill="url(#plateLayer1)" filter="url(#shadow)" />
+                    <ellipse cx="200" cy="440" rx="150" ry="25" fill="url(#plateLayer2)" filter="url(#shadow)" />
+                    <ellipse cx="200" cy="435" rx="130" ry="20" fill="#2E1B10" />
+
+
+                    <path d="M 90 420 Q 200 450 310 420 L 310 290 Q 200 320 90 290 Z" fill="url(#cakeBody)"
+                        filter="url(#shadow)" />
+
+                    <ellipse cx="200" cy="290" rx="110" ry="35" fill="#3D2314" />
+
+                    <path d="M 90 290 
+                             C 90 315, 105 340, 115 340 
+                             C 125 340, 130 310, 140 310
+                             C 150 310, 160 355, 175 355
+                             C 190 355, 195 305, 210 305
+                             C 225 305, 235 345, 250 345
+                             C 265 345, 275 315, 285 315
+                             C 295 315, 305 330, 310 290" fill="url(#frosting)" filter="url(#shadow)" />
+
+                    <ellipse cx="200" cy="285" rx="110" ry="32" fill="#FFFFFF" />
+
+
+                    <g stroke-width="4" stroke-linecap="round">
+                        <line x1="130" y1="280" x2="137" y2="284" stroke="#D4AF37" />
+                        <line x1="160" y1="270" x2="165" y2="265" stroke="#FFEBB3" />
+                        <line x1="190" y1="295" x2="198" y2="292" stroke="#AA7926" />
+                        <line x1="220" y1="275" x2="225" y2="282" stroke="#D4AF37" />
+                        <line x1="250" y1="290" x2="242" y2="293" stroke="#FFEBB3" />
+                        <line x1="260" y1="265" x2="268" y2="262" stroke="#D4AF37" />
+                        <line x1="150" y1="300" x2="145" y2="304" stroke="#FFEBB3" />
+                        <line x1="282" y1="278" x2="275" y2="285" stroke="#AA7926" />
+                    </g>
+
+                    <!-- Candles -->
+                    <g transform="translate(135, 200)">
+                        <rect x="-7" y="0" width="14" height="85" rx="3" fill="url(#candleBase)"
+                            filter="url(#shadow)" />
+                        <path d="M -7 10 L 7 20 M -7 30 L 7 40 M -7 50 L 7 60 M -7 70 L 7 80" stroke="#D4AF37"
+                            stroke-width="4" />
+                        <path d="M 0 0 Q -2 -8 2 -15" fill="none" stroke="#222" stroke-width="2" />
+                    </g>
+
+                    <g transform="translate(200, 180)">
+                        <rect x="-8" y="0" width="16" height="95" rx="4" fill="url(#candleBase)"
+                            filter="url(#shadow)" />
+                        <path d="M -8 10 L 8 22 M -8 32 L 8 44 M -8 54 L 8 66 M -8 76 L 8 88" stroke="#D4AF37"
+                            stroke-width="5" />
+                        <path d="M 0 0 Q 3 -8 -1 -15" fill="none" stroke="#222" stroke-width="2" />
+                    </g>
+
+                    <g transform="translate(265, 210)">
+                        <rect x="-7" y="0" width="14" height="75" rx="3" fill="url(#candleBase)"
+                            filter="url(#shadow)" />
+                        <path d="M -7 15 L 7 25 M -7 35 L 7 45 M -7 55 L 7 65" stroke="#D4AF37" stroke-width="4" />
+                        <path d="M 0 0 Q -3 -8 1 -15" fill="none" stroke="#222" stroke-width="2" />
+                    </g>
+
+                    <g class="flames" filter="url(#candleGlow)">
+                        <g class="flame" id="flame1" style="transform-origin: 137px 185px;">
+                            <path d="M137 185 Q 148 170 137 145 Q 126 170 137 185" fill="#FFA500" filter="url(#glow)" />
+                            <path d="M137 183 Q 142 172 137 158 Q 132 172 137 183" fill="#FFF2B2" />
+                        </g>
+                        <g class="flame" id="flame2" style="transform-origin: 199px 165px;">
+                            <path d="M199 165 Q 211 150 199 120 Q 187 150 199 165" fill="#FFA500" filter="url(#glow)" />
+                            <path d="M199 163 Q 204 152 199 138 Q 194 152 199 163" fill="#FFF2B2" />
+                        </g>
+                        <g class="flame" id="flame3" style="transform-origin: 266px 195px;">
+                            <path d="M266 195 Q 277 180 266 155 Q 255 180 266 195" fill="#FFA500" filter="url(#glow)" />
+                            <path d="M266 193 Q 271 182 266 168 Q 261 182 266 193" fill="#FFF2B2" />
+                        </g>
+                    </g>
+                </svg>
+            </div>
+
+            <div id="birthdayMessage">
+                <p>Doğum günün kutlu olsun 🤍 </p>
+                <p>İyi ki doğdun, iyi ki varsın.</p>
+            </div>
+        </div>
+
+        <div id="controls">
+            <div id="status">Mumu üflemek için mikrofona izin ver</div>
+            <div id="progress-container">
+                <div id="progress-bar"></div>
+            </div>
+            <button id="startBtn">Mikrofonu başlat</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
